@@ -5,11 +5,7 @@ function SignUp() {
     return (
         <>
             <main className="container text-center p-0 col-sm-12 col-md-6 col-lg-4 overflow-hidden">
-                <img
-                    className="w-100 d-block"
-                    src="/roamly-banner.svg"
-                    alt=""
-                />
+               
                 <div className="p-5">
                     <img src="/LOGO.png" alt="FBLA Logo" />
                     <h1 className="mb-4">Welcome To Roamly!</h1>
