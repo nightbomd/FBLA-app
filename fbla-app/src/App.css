@@ -1,0 +1,54 @@
+:root {
+  --bg-main: #FFF9EF;
+  --form-outline: #72B77C;
+  --primary-color: #72B77C;
+  --secondary-color: #4B534C;
+}
+.main-bg {
+  background: var(--bg-main);
+}
+.signup-header {
+  --banner-height: clamp(9rem, 33svh, 19rem);
+  position: relative;
+  --logo-width: 250px;
+  padding-top: calc(var(--banner-height) * 0.93 - var(--logo-width) * 0.45);
+}
+.signup-banner {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: var(--banner-height);
+}
+.signup-logo {
+  position: relative;
+  display: block;
+  width: var(--logo-width);
+  margin: 0 auto;
+}
+.form-control {
+  border: 1px solid var(--form-outline);
+  padding: 0.6rem;
+  border-radius: 1rem;
+}
+.form-control:focus {
+  border: 1px solid var(--form-outline);
+  box-shadow: 0 0 0 0.2rem rgba(114, 183, 124, 0.25);
+}
+.btn {
+  border-radius: 1rem;
+  padding: 0.75rem;
+}
+.btn-primary {
+  background-color: var(--primary-color);
+  border: none;
+}
+.btn-primary:hover {
+  background-color: #5aa66a;
+}
+.btn-secondary {
+  background-color: var(--secondary-color);
+  border: none;
+}
+.btn-secondary:hover {
+  opacity: 0.8;
+}
