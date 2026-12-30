@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" role="img" aria-labelledby="title desc" preserveAspectRatio="none">
+  <title id="title">Green Roamly banner</title>
+  <desc id="desc">A green banner with a curved lower edge.</desc>
+  <path fill="#78bd83" d="M0 0h1000v145c-126 100-307 135-500 135S126 245 0 145z"/>
+</svg>
